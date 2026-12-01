@@ -9,9 +9,9 @@ overlays:
       back_width: 1000
       back_height: 120
       back_color: "#00000099"
-    tmdb_movie: 1300968, 1551025, 1368337, 1765072, 1567605, 1595124, 1286656, 1101383,
-      891621, 1263337, 1339713, 1423191, 1375441, 791523, 1457866, 1381071, 969681,
-      1329016, 687163, 950028
+    tmdb_movie: 1300968, 1765072, 1368337, 1551025, 1457866, 1595124, 1286656, 1567605,
+      1538497, 969681, 1195803, 891621, 1263337, 1101383, 1339713, 1496696, 1400940,
+      1423191, 1381273, 791523
   trending_top10_1:
     overlay:
       name: text(#1)
@@ -39,7 +39,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '1551025'
+    tmdb_movie: '1765072'
   trending_top10_3:
     overlay:
       name: text(#3)
@@ -67,7 +67,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '1765072'
+    tmdb_movie: '1551025'
   trending_top10_5:
     overlay:
       name: text(#5)
@@ -81,7 +81,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '1567605'
+    tmdb_movie: '1457866'
   trending_top10_6:
     overlay:
       name: text(#6)
@@ -123,7 +123,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '1101383'
+    tmdb_movie: '1567605'
   trending_top10_9:
     overlay:
       name: text(#9)
@@ -137,7 +137,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '891621'
+    tmdb_movie: '1538497'
   trending_top10_10:
     overlay:
       name: text(#10)
@@ -151,7 +151,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '1263337'
+    tmdb_movie: '969681'
   trending_top10_11:
     overlay:
       name: text(#11)
@@ -165,7 +165,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '1339713'
+    tmdb_movie: '1195803'
   trending_top10_12:
     overlay:
       name: text(#12)
@@ -179,7 +179,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '1423191'
+    tmdb_movie: '891621'
   trending_top10_13:
     overlay:
       name: text(#13)
@@ -193,7 +193,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '1375441'
+    tmdb_movie: '1263337'
   trending_top10_14:
     overlay:
       name: text(#14)
@@ -207,7 +207,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '791523'
+    tmdb_movie: '1101383'
   trending_top10_15:
     overlay:
       name: text(#15)
@@ -221,7 +221,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '1457866'
+    tmdb_movie: '1339713'
   trending_top10_16:
     overlay:
       name: text(#16)
@@ -235,7 +235,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '1381071'
+    tmdb_movie: '1496696'
   trending_top10_17:
     overlay:
       name: text(#17)
@@ -249,7 +249,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '969681'
+    tmdb_movie: '1400940'
   trending_top10_18:
     overlay:
       name: text(#18)
@@ -263,7 +263,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '1329016'
+    tmdb_movie: '1423191'
   trending_top10_19:
     overlay:
       name: text(#19)
@@ -277,7 +277,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '687163'
+    tmdb_movie: '1381273'
   trending_top10_20:
     overlay:
       name: text(#20)
@@ -291,4 +291,4 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tmdb_movie: '950028'
+    tmdb_movie: '791523'
