@@ -11,10 +11,10 @@ overlays:
       group: TSSK_backdrop
       weight: 25
       name: backdrop
-    tvdb_show: 84159, 268079, 275517, 295443, 305167, 319742, 333700, 340520, 356405,
-      364439, 399959, 413074, 425498, 440147, 443705, 447806, 453634, 454932, 455285,
+    tvdb_show: 84159, 230991, 268079, 275517, 295443, 305167, 319742, 333700, 340520,
+      364439, 399959, 413074, 425498, 440147, 443705, 447806, 450498, 453634, 454932,
       456947, 470456
-  TSSK_TODAY_S3:
+  TSSK_TOMORROW_S7:
     overlay:
       horizontal_align: center
       horizontal_offset: 0
@@ -24,21 +24,9 @@ overlays:
       font_color: '#FFFFFF'
       group: TSSK_text
       weight: 25
-      name: text(SEASON 3 AIRS TODAY)
-    tvdb_show: 356405, 455285
-  TSSK_SUNDAY_S7:
-    overlay:
-      horizontal_align: center
-      horizontal_offset: 0
-      vertical_align: bottom
-      vertical_offset: 35
-      font_size: 70
-      font_color: '#FFFFFF'
-      group: TSSK_text
-      weight: 25
-      name: text(SEASON 7 AIRS SUNDAY)
+      name: text(SEASON 7 AIRS TOMORROW)
     tvdb_show: '319742'
-  TSSK_SUNDAY_S11:
+  TSSK_TOMORROW_S11:
     overlay:
       horizontal_align: center
       horizontal_offset: 0
@@ -48,7 +36,7 @@ overlays:
       font_color: '#FFFFFF'
       group: TSSK_text
       weight: 25
-      name: text(SEASON 11 AIRS SUNDAY)
+      name: text(SEASON 11 AIRS TOMORROW)
     tvdb_show: '333700'
   TSSK_MONDAY_S2:
     overlay:
@@ -230,3 +218,27 @@ overlays:
       weight: 25
       name: text(SEASON 18 AIRS SUN 01/03)
     tvdb_show: '84159'
+  TSSK_MON 01/04_S3:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 3 AIRS MON 01/04)
+    tvdb_show: '450498'
+  TSSK_MON 01/04_S24:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 24 AIRS MON 01/04)
+    tvdb_show: '230991'
