@@ -11,10 +11,10 @@ overlays:
       group: TSSK_backdrop
       weight: 25
       name: backdrop
-    tvdb_show: 84159, 230991, 268079, 275517, 295443, 305167, 340520, 350665, 364439,
-      399959, 413074, 419879, 425498, 434988, 440147, 440865, 443705, 446234, 447183,
-      447806, 450498, 453634, 454932, 456947, 462404, 470456
-  TSSK_TODAY_S2:
+    tvdb_show: 81275, 84159, 196741, 230991, 268079, 275517, 295443, 340520, 350665,
+      364439, 413074, 419879, 425498, 434988, 440147, 440865, 443705, 446234, 447183,
+      447806, 448176, 450498, 453634, 456947, 457402, 457722, 462404
+  TSSK_TOMORROW_S20:
     overlay:
       horizontal_align: center
       horizontal_offset: 0
@@ -24,31 +24,7 @@ overlays:
       font_color: '#FFFFFF'
       group: TSSK_text
       weight: 25
-      name: text(SEASON 2 AIRS TODAY)
-    tvdb_show: 305167, 454932, 470456
-  TSSK_TODAY_S6:
-    overlay:
-      horizontal_align: center
-      horizontal_offset: 0
-      vertical_align: bottom
-      vertical_offset: 35
-      font_size: 70
-      font_color: '#FFFFFF'
-      group: TSSK_text
-      weight: 25
-      name: text(SEASON 6 AIRS TODAY)
-    tvdb_show: '399959'
-  TSSK_WEDNESDAY_S20:
-    overlay:
-      horizontal_align: center
-      horizontal_offset: 0
-      vertical_align: bottom
-      vertical_offset: 35
-      font_size: 70
-      font_color: '#FFFFFF'
-      group: TSSK_text
-      weight: 25
-      name: text(SEASON 20 AIRS WEDNESDAY)
+      name: text(SEASON 20 AIRS TOMORROW)
     tvdb_show: '425498'
   TSSK_THURSDAY_S4:
     overlay:
@@ -278,3 +254,39 @@ overlays:
       weight: 25
       name: text(SEASON 9 AIRS WED 01/06)
     tvdb_show: '350665'
+  TSSK_THU 01/07_S3:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 3 AIRS THU 01/07)
+    tvdb_show: 448176, 457402, 457722
+  TSSK_THU 01/07_S16:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 16 AIRS THU 01/07)
+    tvdb_show: '196741'
+  TSSK_THU 01/07_S31:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 31 AIRS THU 01/07)
+    tvdb_show: '81275'

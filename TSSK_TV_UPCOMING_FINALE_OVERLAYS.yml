@@ -11,12 +11,12 @@ overlays:
       group: TSSK_backdrop
       weight: 40
       name: backdrop
-    tvdb_show: 71067, 74281, 76119, 77666, 81068, 84669, 122511, 246941, 248469, 262788,
-      266449, 272562, 278266, 303252, 320666, 353129, 353535, 362391, 367524, 372309,
-      376916, 378982, 406379, 407414, 410818, 418618, 422035, 427910, 433263, 434456,
-      440706, 440875, 445002, 454545, 458613, 459746, 461881, 462960, 463593, 464093,
-      464466, 465690, 468012, 470085, 473522, 476190, 477804, 478173, 483640, 485127,
-      485552
+    tvdb_show: 72746, 74281, 76119, 77666, 80748, 81068, 83221, 83231, 84669, 91171,
+      122511, 246941, 248469, 262788, 266449, 270262, 272562, 278266, 303252, 320666,
+      337490, 353535, 362391, 367524, 372309, 376916, 378982, 407414, 410818, 422035,
+      427910, 434456, 440706, 440875, 445002, 454545, 454932, 458039, 458613, 461881,
+      463593, 464077, 464390, 464466, 465690, 470085, 473522, 476190, 477804, 478173,
+      485127, 485552
   TSSK_TODAY:
     overlay:
       horizontal_align: center
@@ -28,7 +28,7 @@ overlays:
       group: TSSK_text
       weight: 40
       name: text(FINALE AIRS TODAY)
-    tvdb_show: 71067, 406379, 418618, 459746, 462960, 464093, 468012, 483640
+    tvdb_show: 84669, 246941, 262788, 272562, 353535, 422035, 427910, 473522, 485552
   TSSK_TOMORROW:
     overlay:
       horizontal_align: center
@@ -40,19 +40,7 @@ overlays:
       group: TSSK_text
       weight: 40
       name: text(FINALE AIRS TOMORROW)
-    tvdb_show: 84669, 246941, 262788, 272562, 353535, 422035, 427910, 473522, 485552
-  TSSK_WEDNESDAY:
-    overlay:
-      horizontal_align: center
-      horizontal_offset: 0
-      vertical_align: bottom
-      vertical_offset: 35
-      font_size: 70
-      font_color: '#FFFFFF'
-      group: TSSK_text
-      weight: 40
-      name: text(FINALE AIRS WEDNESDAY)
-    tvdb_show: 77666, 122511, 372309, 376916, 463593, 465690, 478173
+    tvdb_show: 77666, 122511, 270262, 372309, 376916, 463593, 465690, 478173
   TSSK_THURSDAY:
     overlay:
       horizontal_align: center
@@ -64,7 +52,7 @@ overlays:
       group: TSSK_text
       weight: 40
       name: text(FINALE AIRS THURSDAY)
-    tvdb_show: 248469, 278266, 353129, 362391, 367524, 410818, 454545, 464466, 485127
+    tvdb_show: 83231, 248469, 278266, 362391, 367524, 410818, 454545, 464466, 485127
   TSSK_FRIDAY:
     overlay:
       horizontal_align: center
@@ -101,7 +89,7 @@ overlays:
       weight: 40
       name: text(FINALE AIRS SUNDAY)
     tvdb_show: 303252, 440706, 470085
-  TSSK_MON 12/14:
+  TSSK_MONDAY:
     overlay:
       horizontal_align: center
       horizontal_offset: 0
@@ -111,8 +99,9 @@ overlays:
       font_color: '#FFFFFF'
       group: TSSK_text
       weight: 40
-      name: text(FINALE AIRS MON 12/14)
-    tvdb_show: 320666, 445002
+      name: text(FINALE AIRS MONDAY)
+    tvdb_show: 72746, 80748, 83221, 91171, 320666, 337490, 445002, 454932, 458039,
+      464077, 464390
   TSSK_WED 12/16:
     overlay:
       horizontal_align: center
@@ -161,15 +150,3 @@ overlays:
       weight: 40
       name: text(FINALE AIRS SAT 12/26)
     tvdb_show: '81068'
-  TSSK_TUE 01/05:
-    overlay:
-      horizontal_align: center
-      horizontal_offset: 0
-      vertical_align: bottom
-      vertical_offset: 35
-      font_size: 70
-      font_color: '#FFFFFF'
-      group: TSSK_text
-      weight: 40
-      name: text(FINALE AIRS TUE 01/05)
-    tvdb_show: '433263'
