@@ -10,8 +10,8 @@ overlays:
       back_height: 120
       back_color: "#00000099"
     tvdb_show: 463695, 452595, 430654, 446831, 408436, 415151, 413215, 364412, 399731,
-      429920, 426606, 447848, 463435, 455562, 397807, 75692, 421654, 467092, 428433,
-      73762
+      429920, 426606, 447848, 463435, 455562, 397807, 75692, 421654, 467092, 399959,
+      428433
   trending_top10_1_tvdb:
     overlay:
       name: text(#1)
@@ -277,7 +277,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tvdb_show: '428433'
+    tvdb_show: '399959'
   trending_top10_20_tvdb:
     overlay:
       name: text(#20)
@@ -291,4 +291,4 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tvdb_show: '73762'
+    tvdb_show: '428433'
