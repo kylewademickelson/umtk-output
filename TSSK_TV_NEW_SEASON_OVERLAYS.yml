@@ -11,11 +11,13 @@ overlays:
       group: TSSK_backdrop
       weight: 25
       name: backdrop
-    tvdb_show: 71256, 71890, 72231, 80763, 81275, 84159, 85002, 183411, 196741, 230991,
-      268079, 275517, 297219, 302427, 350665, 364439, 386630, 411959, 413074, 419879,
-      428163, 434988, 440865, 443550, 443705, 444633, 446234, 447183, 448176, 450498,
-      451584, 456947, 457402, 457722, 462404, 474325
-  TSSK_MONDAY_S4:
+    tvdb_show: 70874, 71256, 71890, 72231, 73182, 76355, 80748, 80763, 80905, 81275,
+      82548, 84159, 85002, 158951, 183411, 196741, 230991, 268079, 275517, 286058,
+      299845, 301057, 302427, 350665, 364439, 371728, 386630, 409858, 411959, 413074,
+      419879, 422241, 424866, 428163, 434988, 440865, 443550, 443705, 444633, 446234,
+      447183, 448176, 450498, 451584, 452704, 452853, 455379, 456947, 457402, 457722,
+      462404, 474325
+  TSSK_TODAY_S284:
     overlay:
       horizontal_align: center
       horizontal_offset: 0
@@ -25,8 +27,44 @@ overlays:
       font_color: '#FFFFFF'
       group: TSSK_text
       weight: 25
-      name: text(SEASON 4 AIRS MONDAY)
+      name: text(SEASON 284 AIRS TODAY)
+    tvdb_show: '73182'
+  TSSK_TOMORROW_S4:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 4 AIRS TOMORROW)
     tvdb_show: '443550'
+  TSSK_TOMORROW_S25:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 25 AIRS TOMORROW)
+    tvdb_show: '158951'
+  TSSK_TUESDAY_S6:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 6 AIRS TUESDAY)
+    tvdb_show: '409858'
   TSSK_TUESDAY_S217:
     overlay:
       horizontal_align: center
@@ -39,6 +77,18 @@ overlays:
       weight: 25
       name: text(SEASON 217 AIRS TUESDAY)
     tvdb_show: '183411'
+  TSSK_WEDNESDAY_S21:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 21 AIRS WEDNESDAY)
+    tvdb_show: '80905'
   TSSK_THURSDAY_S6:
     overlay:
       horizontal_align: center
@@ -51,6 +101,18 @@ overlays:
       weight: 25
       name: text(SEASON 6 AIRS THURSDAY)
     tvdb_show: '364439'
+  TSSK_MON 12/28_S2:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 2 AIRS MON 12/28)
+    tvdb_show: '452853'
   TSSK_TUE 12/29_S2:
     overlay:
       horizontal_align: center
@@ -75,6 +137,18 @@ overlays:
       weight: 25
       name: text(SEASON 3 AIRS WED 12/30)
     tvdb_show: '413074'
+  TSSK_FRI 01/01_S3:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 3 AIRS FRI 01/01)
+    tvdb_show: '299845'
   TSSK_FRI 01/01_S4:
     overlay:
       horizontal_align: center
@@ -87,6 +161,18 @@ overlays:
       weight: 25
       name: text(SEASON 4 AIRS FRI 01/01)
     tvdb_show: '443705'
+  TSSK_SUN 01/03_S7:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 7 AIRS SUN 01/03)
+    tvdb_show: '301057'
   TSSK_SUN 01/03_S10:
     overlay:
       horizontal_align: center
@@ -159,6 +245,18 @@ overlays:
       weight: 25
       name: text(SEASON 24 AIRS MON 01/04)
     tvdb_show: '230991'
+  TSSK_MON 01/04_S30:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 30 AIRS MON 01/04)
+    tvdb_show: '76355'
   TSSK_MON 01/04_S32:
     overlay:
       horizontal_align: center
@@ -171,6 +269,18 @@ overlays:
       weight: 25
       name: text(SEASON 32 AIRS MON 01/04)
     tvdb_show: '71256'
+  TSSK_MON 01/04_S2027:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 2027 AIRS MON 01/04)
+    tvdb_show: '80748'
   TSSK_TUE 01/05_S3:
     overlay:
       horizontal_align: center
@@ -195,6 +305,18 @@ overlays:
       weight: 25
       name: text(SEASON 5 AIRS TUE 01/05)
     tvdb_show: '419879'
+  TSSK_TUE 01/05_S10:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 10 AIRS TUE 01/05)
+    tvdb_show: '371728'
   TSSK_TUE 01/05_S12:
     overlay:
       horizontal_align: center
@@ -206,7 +328,7 @@ overlays:
       group: TSSK_text
       weight: 25
       name: text(SEASON 12 AIRS TUE 01/05)
-    tvdb_show: '297219'
+    tvdb_show: '70874'
   TSSK_WED 01/06_S2:
     overlay:
       horizontal_align: center
@@ -242,7 +364,7 @@ overlays:
       group: TSSK_text
       weight: 25
       name: text(SEASON 4 AIRS WED 01/06)
-    tvdb_show: 440865, 444633, 446234
+    tvdb_show: 424866, 440865, 444633, 446234
   TSSK_WED 01/06_S9:
     overlay:
       horizontal_align: center
@@ -255,6 +377,18 @@ overlays:
       weight: 25
       name: text(SEASON 9 AIRS WED 01/06)
     tvdb_show: '350665'
+  TSSK_WED 01/06_S11:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 11 AIRS WED 01/06)
+    tvdb_show: '286058'
   TSSK_THU 01/07_S3:
     overlay:
       horizontal_align: center
@@ -266,7 +400,7 @@ overlays:
       group: TSSK_text
       weight: 25
       name: text(SEASON 3 AIRS THU 01/07)
-    tvdb_show: 448176, 457402, 457722
+    tvdb_show: 422241, 448176, 457402, 457722
   TSSK_THU 01/07_S16:
     overlay:
       horizontal_align: center
@@ -303,6 +437,18 @@ overlays:
       weight: 25
       name: text(SEASON 19 AIRS FRI 01/08)
     tvdb_show: '85002'
+  TSSK_FRI 01/08_S20:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 20 AIRS FRI 01/08)
+    tvdb_show: '82548'
   TSSK_TUE 01/12_S18:
     overlay:
       horizontal_align: center
@@ -363,6 +509,18 @@ overlays:
       weight: 25
       name: text(SEASON 25 AIRS FRI 01/15)
     tvdb_show: '72231'
+  TSSK_MON 01/18_S2:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 25
+      name: text(SEASON 2 AIRS MON 01/18)
+    tvdb_show: 452704, 455379
   TSSK_MON 01/18_S40:
     overlay:
       horizontal_align: center
