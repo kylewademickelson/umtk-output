@@ -11,9 +11,9 @@ overlays:
       group: TSSK_backdrop
       weight: 40
       name: backdrop
-    tvdb_show: 76846, 81068, 127021, 183411, 248051, 253695, 268009, 289239, 303252,
-      305167, 323152, 376916, 392331, 409858, 413874, 420069, 421654, 423022, 429785,
-      434456, 435916, 440706, 448246, 449045, 455562, 462960, 463434, 485635
+    tvdb_show: 76846, 81068, 127021, 183411, 248051, 253695, 289239, 303252, 305167,
+      323152, 350071, 376916, 409858, 413874, 420069, 421654, 423022, 429785, 434456,
+      435916, 440706, 449045, 455562, 462856, 462960, 463434
   TSSK_TODAY:
     overlay:
       horizontal_align: center
@@ -25,7 +25,7 @@ overlays:
       group: TSSK_text
       weight: 40
       name: text(FINALE AIRS TODAY)
-    tvdb_show: 268009, 392331, 448246, 485635
+    tvdb_show: 81068, 248051
   TSSK_TOMORROW:
     overlay:
       horizontal_align: center
@@ -37,18 +37,6 @@ overlays:
       group: TSSK_text
       weight: 40
       name: text(FINALE AIRS TOMORROW)
-    tvdb_show: 81068, 248051
-  TSSK_SUNDAY:
-    overlay:
-      horizontal_align: center
-      horizontal_offset: 0
-      vertical_align: bottom
-      vertical_offset: 35
-      font_size: 70
-      font_color: '#FFFFFF'
-      group: TSSK_text
-      weight: 40
-      name: text(FINALE AIRS SUNDAY)
     tvdb_show: 420069, 423022, 440706
   TSSK_MONDAY:
     overlay:
@@ -98,7 +86,7 @@ overlays:
       weight: 40
       name: text(FINALE AIRS THURSDAY)
     tvdb_show: '421654'
-  TSSK_FRI 01/01:
+  TSSK_FRIDAY:
     overlay:
       horizontal_align: center
       horizontal_offset: 0
@@ -108,7 +96,7 @@ overlays:
       font_color: '#FFFFFF'
       group: TSSK_text
       weight: 40
-      name: text(FINALE AIRS FRI 01/01)
+      name: text(FINALE AIRS FRIDAY)
     tvdb_show: '434456'
   TSSK_SAT 01/02:
     overlay:
@@ -170,3 +158,15 @@ overlays:
       weight: 40
       name: text(FINALE AIRS SUN 01/10)
     tvdb_show: '127021'
+  TSSK_MON 01/25:
+    overlay:
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: bottom
+      vertical_offset: 35
+      font_size: 70
+      font_color: '#FFFFFF'
+      group: TSSK_text
+      weight: 40
+      name: text(FINALE AIRS MON 01/25)
+    tvdb_show: 350071, 462856
