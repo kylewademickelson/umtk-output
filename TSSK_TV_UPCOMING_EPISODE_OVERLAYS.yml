@@ -11,15 +11,15 @@ overlays:
       group: TSSK_backdrop
       weight: 20
       name: backdrop
-    tvdb_show: 70328, 70366, 71565, 71663, 71753, 72108, 72368, 72480, 72716, 72746,
-      73182, 73290, 73762, 74326, 74897, 75332, 75692, 76177, 76235, 76548, 77072,
-      77075, 77444, 77715, 79838, 80297, 80660, 80851, 80905, 81157, 81670, 82918,
-      83221, 83774, 84669, 158951, 192351, 253695, 258541, 269641, 276515, 295443,
-      295640, 333700, 334149, 337907, 356405, 358389, 366049, 368638, 369316, 372309,
-      399731, 399959, 400267, 402910, 408436, 420063, 420544, 421076, 425498, 428433,
-      430543, 433263, 440147, 440149, 443550, 444350, 447806, 448023, 448836, 449708,
-      449880, 451065, 452595, 455285, 460392, 460463, 462451, 463433, 463435, 463505,
-      463588, 470002, 474399, 476594, 476836, 477713, 485150
+    tvdb_show: 70328, 70366, 71565, 71753, 72108, 72368, 72480, 72716, 72746, 73290,
+      73762, 74326, 74897, 75332, 75692, 76177, 76235, 76548, 77072, 77075, 77106,
+      77444, 77715, 79838, 80297, 80660, 80851, 80905, 81157, 81670, 82918, 83221,
+      83774, 84669, 158951, 192351, 253695, 258541, 269641, 276515, 295443, 295640,
+      333700, 334149, 337907, 356405, 358389, 366049, 369316, 372309, 376916, 399731,
+      399959, 400267, 402910, 408436, 420063, 420544, 421076, 425498, 428433, 430543,
+      433263, 433637, 440147, 440149, 443550, 444350, 447806, 448023, 448836, 449708,
+      449880, 451065, 455285, 460392, 460463, 462451, 463433, 463435, 463505, 463588,
+      474399, 476594, 476836, 477713, 485150
   TSSK_TODAY:
     overlay:
       horizontal_align: center
@@ -31,8 +31,8 @@ overlays:
       group: TSSK_text
       weight: 20
       name: text(NEXT EPISODE TODAY)
-    tvdb_show: 71565, 71663, 73182, 73290, 77715, 83774, 158951, 368638, 399731, 452595,
-      470002, 474399
+    tvdb_show: 70328, 70366, 71565, 75332, 77072, 77075, 77106, 77715, 79838, 158951,
+      333700, 358389, 399959, 420544, 485150
   TSSK_TOMORROW:
     overlay:
       horizontal_align: center
@@ -44,19 +44,6 @@ overlays:
       group: TSSK_text
       weight: 20
       name: text(NEXT EPISODE TOMORROW)
-    tvdb_show: 70328, 70366, 75332, 77072, 77075, 79838, 333700, 358389, 399959, 420544,
-      485150
-  TSSK_TUESDAY:
-    overlay:
-      horizontal_align: center
-      horizontal_offset: 0
-      vertical_align: bottom
-      vertical_offset: 35
-      font_size: 70
-      font_color: '#FFFFFF'
-      group: TSSK_text
-      weight: 20
-      name: text(NEXT EPISODE TUESDAY)
     tvdb_show: 72480, 84669, 253695, 276515, 295443, 408436, 440149
   TSSK_WEDNESDAY:
     overlay:
@@ -69,7 +56,7 @@ overlays:
       group: TSSK_text
       weight: 20
       name: text(NEXT EPISODE WEDNESDAY)
-    tvdb_show: 71753, 425498, 447806, 448836
+    tvdb_show: 71753, 376916, 425498, 447806, 448836
   TSSK_THURSDAY:
     overlay:
       horizontal_align: center
@@ -106,7 +93,7 @@ overlays:
       weight: 20
       name: text(NEXT EPISODE SATURDAY)
     tvdb_show: '80297'
-  TSSK_SUN 01/03:
+  TSSK_SUNDAY:
     overlay:
       horizontal_align: center
       horizontal_offset: 0
@@ -116,8 +103,8 @@ overlays:
       font_color: '#FFFFFF'
       group: TSSK_text
       weight: 20
-      name: text(NEXT EPISODE SUN 01/03)
-    tvdb_show: '443550'
+      name: text(NEXT EPISODE SUNDAY)
+    tvdb_show: 73290, 83774, 399731, 433637, 443550, 474399
   TSSK_MON 01/04:
     overlay:
       horizontal_align: center
