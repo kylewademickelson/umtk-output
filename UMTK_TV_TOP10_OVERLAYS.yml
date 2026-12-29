@@ -9,8 +9,8 @@ overlays:
       back_width: 1000
       back_height: 120
       back_color: "#00000099"
-    tvdb_show: 452595, 430654, 399959, 413215, 364412, 408436, 399731, 415151, 455562,
-      429920, 400267, 75692, 397807, 428433, 261109, 402910
+    tvdb_show: 433637, 452595, 430654, 399959, 364412, 413215, 408436, 399731, 455562,
+      415151, 429920, 75692, 400267
   trending_top10_1_tvdb:
     overlay:
       name: text(#1)
@@ -24,7 +24,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tvdb_show: '452595'
+    tvdb_show: '433637'
   trending_top10_2_tvdb:
     overlay:
       name: text(#2)
@@ -38,7 +38,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tvdb_show: '430654'
+    tvdb_show: '452595'
   trending_top10_3_tvdb:
     overlay:
       name: text(#3)
@@ -52,7 +52,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tvdb_show: '399959'
+    tvdb_show: '430654'
   trending_top10_4_tvdb:
     overlay:
       name: text(#4)
@@ -66,7 +66,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tvdb_show: '413215'
+    tvdb_show: '399959'
   trending_top10_5_tvdb:
     overlay:
       name: text(#5)
@@ -94,7 +94,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tvdb_show: '408436'
+    tvdb_show: '413215'
   trending_top10_7_tvdb:
     overlay:
       name: text(#7)
@@ -108,7 +108,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tvdb_show: '399731'
+    tvdb_show: '408436'
   trending_top10_8_tvdb:
     overlay:
       name: text(#8)
@@ -122,7 +122,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tvdb_show: '415151'
+    tvdb_show: '399731'
   trending_top10_9_tvdb:
     overlay:
       name: text(#9)
@@ -150,7 +150,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tvdb_show: '429920'
+    tvdb_show: '415151'
   trending_top10_11_tvdb:
     overlay:
       name: text(#11)
@@ -164,7 +164,7 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tvdb_show: '400267'
+    tvdb_show: '429920'
   trending_top10_12_tvdb:
     overlay:
       name: text(#12)
@@ -192,46 +192,4 @@ overlays:
       font_size: 60
       font_color: "#111111"
       back_color: "#F2C94C"
-    tvdb_show: '397807'
-  trending_top10_14_tvdb:
-    overlay:
-      name: text(#14)
-      horizontal_align: right
-      vertical_align: top
-      horizontal_offset: 15
-      vertical_offset: 15
-      back_width: 170
-      back_height: 100
-      back_radius: 30
-      font_size: 60
-      font_color: "#111111"
-      back_color: "#F2C94C"
-    tvdb_show: '428433'
-  trending_top10_15_tvdb:
-    overlay:
-      name: text(#15)
-      horizontal_align: right
-      vertical_align: top
-      horizontal_offset: 15
-      vertical_offset: 15
-      back_width: 170
-      back_height: 100
-      back_radius: 30
-      font_size: 60
-      font_color: "#111111"
-      back_color: "#F2C94C"
-    tvdb_show: '261109'
-  trending_top10_16_tvdb:
-    overlay:
-      name: text(#16)
-      horizontal_align: right
-      vertical_align: top
-      horizontal_offset: 15
-      vertical_offset: 15
-      back_width: 170
-      back_height: 100
-      back_radius: 30
-      font_size: 60
-      font_color: "#111111"
-      back_color: "#F2C94C"
-    tvdb_show: '402910'
+    tvdb_show: '400267'
