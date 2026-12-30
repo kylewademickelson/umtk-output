@@ -11,15 +11,15 @@ overlays:
       group: TSSK_backdrop
       weight: 20
       name: backdrop
-    tvdb_show: 70328, 70366, 71565, 71753, 72108, 72368, 72480, 72716, 72746, 73290,
-      73762, 74326, 74897, 75332, 75692, 76177, 76235, 76548, 77072, 77075, 77444,
-      77715, 79838, 80297, 80660, 80851, 80905, 81157, 81670, 82918, 83221, 83774,
-      84669, 158951, 192351, 253695, 258541, 269641, 276515, 278266, 295443, 295640,
-      325186, 334149, 337907, 356405, 358389, 366049, 369316, 372309, 376916, 399731,
+    tvdb_show: 70328, 70366, 71565, 71753, 72108, 72368, 72716, 72746, 73290, 73762,
+      74326, 74897, 75332, 75692, 76177, 76235, 76548, 77072, 77075, 77444, 77715,
+      79838, 80297, 80660, 80851, 80905, 81157, 81670, 82918, 83221, 83774, 84669,
+      158951, 192351, 258541, 269641, 270261, 270262, 276515, 278266, 295443, 295640,
+      325186, 334149, 337907, 350071, 356405, 358389, 366049, 369316, 372309, 399731,
       399959, 400267, 402910, 408436, 420063, 420544, 421076, 425498, 428433, 430543,
-      433263, 433637, 440147, 440149, 443550, 444350, 447806, 448023, 448836, 449708,
-      449880, 451065, 455285, 460392, 460463, 462451, 463433, 463435, 463505, 463588,
-      466987, 474399, 476594, 476836, 477713, 485150
+      433263, 433637, 440147, 440149, 443550, 444350, 447806, 448023, 448836, 449045,
+      449708, 449880, 451065, 455285, 460392, 460463, 462451, 462856, 462960, 463433,
+      463435, 463505, 463588, 464093, 466987, 474399, 476594, 476836, 477713, 485150
   TSSK_TODAY:
     overlay:
       horizontal_align: center
@@ -31,8 +31,8 @@ overlays:
       group: TSSK_text
       weight: 20
       name: text(NEXT EPISODE TODAY)
-    tvdb_show: 70328, 70366, 71565, 72480, 75332, 77072, 77075, 77715, 79838, 84669,
-      158951, 253695, 276515, 295443, 408436, 440149
+    tvdb_show: 70328, 70366, 71565, 71753, 75332, 77072, 77075, 77715, 79838, 158951,
+      425498, 448836, 449045
   TSSK_TOMORROW:
     overlay:
       horizontal_align: center
@@ -44,18 +44,6 @@ overlays:
       group: TSSK_text
       weight: 20
       name: text(NEXT EPISODE TOMORROW)
-    tvdb_show: 71753, 376916, 425498, 447806, 448836
-  TSSK_THURSDAY:
-    overlay:
-      horizontal_align: center
-      horizontal_offset: 0
-      vertical_align: bottom
-      vertical_offset: 35
-      font_size: 70
-      font_color: '#FFFFFF'
-      group: TSSK_text
-      weight: 20
-      name: text(NEXT EPISODE THURSDAY)
     tvdb_show: 80660, 366049, 451065
   TSSK_FRIDAY:
     overlay:
@@ -92,7 +80,7 @@ overlays:
       group: TSSK_text
       weight: 20
       name: text(NEXT EPISODE SUNDAY)
-    tvdb_show: 73290, 83774, 325186, 399731, 433637, 443550, 466987, 474399
+    tvdb_show: 73290, 83774, 270262, 325186, 399731, 433637, 443550, 466987, 474399
   TSSK_MONDAY:
     overlay:
       horizontal_align: center
@@ -104,8 +92,9 @@ overlays:
       group: TSSK_text
       weight: 20
       name: text(NEXT EPISODE MONDAY)
-    tvdb_show: 72746, 81670, 83221, 192351, 334149, 358389, 399959, 463588, 485150
-  TSSK_TUE 01/05:
+    tvdb_show: 72746, 81670, 83221, 192351, 270261, 334149, 358389, 399959, 462960,
+      463588, 464093, 485150
+  TSSK_TUESDAY:
     overlay:
       horizontal_align: center
       horizontal_offset: 0
@@ -115,8 +104,9 @@ overlays:
       font_color: '#FFFFFF'
       group: TSSK_text
       weight: 20
-      name: text(NEXT EPISODE TUE 01/05)
-    tvdb_show: 72716, 80905, 369316, 433263, 463505
+      name: text(NEXT EPISODE TUESDAY)
+    tvdb_show: 72716, 80905, 84669, 276515, 295443, 369316, 408436, 433263, 440149,
+      463505
   TSSK_WED 01/06:
     overlay:
       horizontal_align: center
@@ -128,7 +118,7 @@ overlays:
       group: TSSK_text
       weight: 20
       name: text(NEXT EPISODE WED 01/06)
-    tvdb_show: 258541, 269641, 295640, 372309
+    tvdb_show: 258541, 269641, 295640, 372309, 447806
   TSSK_THU 01/07:
     overlay:
       horizontal_align: center
@@ -284,4 +274,4 @@ overlays:
       group: TSSK_text
       weight: 20
       name: text(NEXT EPISODE MON 01/25)
-    tvdb_show: '476594'
+    tvdb_show: 350071, 462856, 476594
