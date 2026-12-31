@@ -11,8 +11,9 @@ overlays:
       group: TSSK_backdrop
       weight: 40
       name: backdrop
-    tvdb_show: 72480, 127021, 138551, 183411, 208111, 253695, 303252, 320666, 333700,
-      358646, 368638, 376916, 413874, 421654, 429785, 434456, 435916, 452595, 470002
+    tvdb_show: 71565, 71753, 77075, 77715, 122511, 127021, 138551, 183411, 208111,
+      320666, 333700, 358646, 368638, 376916, 413874, 421654, 425498, 429785, 434456,
+      435916, 448836, 452595, 464613, 470002
   TSSK_TODAY:
     overlay:
       horizontal_align: center
@@ -24,7 +25,7 @@ overlays:
       group: TSSK_text
       weight: 40
       name: text(FINALE AIRS TODAY)
-    tvdb_show: '72480'
+    tvdb_show: 71565, 71753, 77075, 77715, 421654
   TSSK_TOMORROW:
     overlay:
       horizontal_align: center
@@ -36,18 +37,6 @@ overlays:
       group: TSSK_text
       weight: 40
       name: text(FINALE AIRS TOMORROW)
-    tvdb_show: '421654'
-  TSSK_FRIDAY:
-    overlay:
-      horizontal_align: center
-      horizontal_offset: 0
-      vertical_align: bottom
-      vertical_offset: 35
-      font_size: 70
-      font_color: '#FFFFFF'
-      group: TSSK_text
-      weight: 40
-      name: text(FINALE AIRS FRIDAY)
     tvdb_show: '434456'
   TSSK_SATURDAY:
     overlay:
@@ -72,7 +61,7 @@ overlays:
       group: TSSK_text
       weight: 40
       name: text(FINALE AIRS SUNDAY)
-    tvdb_show: 303252, 368638, 452595, 470002
+    tvdb_show: 368638, 452595, 470002
   TSSK_MONDAY:
     overlay:
       horizontal_align: center
@@ -96,8 +85,8 @@ overlays:
       group: TSSK_text
       weight: 40
       name: text(FINALE AIRS TUESDAY)
-    tvdb_show: 183411, 253695, 358646
-  TSSK_WED 01/06:
+    tvdb_show: 183411, 358646
+  TSSK_WEDNESDAY:
     overlay:
       horizontal_align: center
       horizontal_offset: 0
@@ -107,8 +96,8 @@ overlays:
       font_color: '#FFFFFF'
       group: TSSK_text
       weight: 40
-      name: text(FINALE AIRS WED 01/06)
-    tvdb_show: '376916'
+      name: text(FINALE AIRS WEDNESDAY)
+    tvdb_show: 122511, 376916, 425498, 448836, 464613
   TSSK_THU 01/07:
     overlay:
       horizontal_align: center
